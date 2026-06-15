@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Spikra — AI-focused Zoho Premium Partner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2540"/>
+      <stop offset="0.7" stop-color="#034760"/>
+      <stop offset="1" stop-color="#023445"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#F15D22" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F15D22" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(90,150)" font-family="Inter, Arial, sans-serif">
+    <text x="0" y="0" fill="#ffd9c7" font-size="26" font-weight="600" letter-spacing="3">AI-FOCUSED ZOHO PREMIUM PARTNER</text>
+    <text x="0" y="120" fill="#ffffff" font-size="76" font-weight="800">Spikra</text>
+    <text x="0" y="210" fill="#e8f1f6" font-size="40" font-weight="600">Your whole business on one</text>
+    <text x="0" y="262" fill="#e8f1f6" font-size="40" font-weight="600">connected Zoho system.</text>
+    <text x="0" y="350" fill="#b9d2de" font-size="26">Solar · Real Estate · ITES · NBFC — and across industries</text>
+  </g>
+</svg>

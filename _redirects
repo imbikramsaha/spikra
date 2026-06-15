@@ -1,0 +1,14 @@
+# Netlify-style redirects. For Apache use the Redirect 301 equivalents in README.md.
+
+# Renamed in the team's new structure
+/services             /what-we-do/                301
+/services/            /what-we-do/                301
+
+# Earlier-draft paths → current structure
+/contact              /contact-us/                301
+/about.html           /about/                     301
+/faq                  /growth-solutions/#faq      301
+/industries/solar         /growth-solutions/#solar         301
+/industries/real-estate   /growth-solutions/#real-estate   301
+/industries/ites          /growth-solutions/#ites          301
+/industries/nbfc          /growth-solutions/#nbfc          301
